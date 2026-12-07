@@ -30,3 +30,9 @@ venv/
 # Editor/OS
 .DS_Store
 .vscode/
+
+# Terraform plan output embeds variable values in plain text, including sensitive ones
+*plan.json
+*.tfplan
+tfplan*
+!sample_plan.json
